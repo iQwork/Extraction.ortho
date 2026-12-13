@@ -1,0 +1,8 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي | Teeth Extraction in Orthodontics",
+  "description": "منصة الدكتور ياسر ضياء الأسدي التفاعلية لطب وجراحة الفم والأسنان - محاضرة Orthodontics Lecture 14: Teeth Extraction in Orthodontics",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
